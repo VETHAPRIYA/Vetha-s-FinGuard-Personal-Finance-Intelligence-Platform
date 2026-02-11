@@ -73,33 +73,179 @@ npm start
 Access the application at [`http://localhost:3000/`](http://localhost:3000/).
 To get started create a new account using your email.
 
-## Screenshots
+# 💰 FinGuard — Personal Finance Intelligence Platform
 
-![Screenshot 2024-04-18 091658](https://github.com/DharshiBalasubramaniyam/Fullstack-Expense-Tracker/assets/139672976/7637b70d-8b9f-485e-84f6-bce3c940f3f2)
-![Screenshot 2024-04-18 091720](https://github.com/DharshiBalasubramaniyam/Fullstack-Expense-Tracker/assets/139672976/f58e2e13-7db4-439a-b371-ce9b6e5838c7)
-![Screenshot 2024-04-18 091743](https://github.com/DharshiBalasubramaniyam/Fullstack-Expense-Tracker/assets/139672976/dbcfdbd2-d515-4197-b5ff-11ba0aed2dcf)
-![Screenshot 2024-04-18 091803](https://github.com/DharshiBalasubramaniyam/Fullstack-Expense-Tracker/assets/139672976/9d271a52-1444-4739-afe4-f51aa616d55e)
+FinGuard is a full-stack personal finance management platform that helps users securely track expenses, manage transactions, and gain financial insights using a modern web architecture and JWT-based authentication.
 
-Users's stuff
+Built using **Spring Boot + MySQL + JWT + React (frontend in progress)**.
 
-![Screenshot 2024-04-22 153501](https://github.com/DharshiBalasubramaniyam/Fullstack-Expense-Tracker/assets/139672976/a8e6d65b-626f-493e-922d-dd7c26d8294c)
-![Screenshot 2024-04-22 153536](https://github.com/DharshiBalasubramaniyam/Fullstack-Expense-Tracker/assets/139672976/ed01d05e-cead-43c5-8959-6b64615fee43)
-![Screenshot 2024-04-22 153556](https://github.com/DharshiBalasubramaniyam/Fullstack-Expense-Tracker/assets/139672976/40ab0b82-b38d-4a19-9044-d226e3f345ed)
-![Screenshot 2024-04-22 153622](https://github.com/DharshiBalasubramaniyam/Fullstack-Expense-Tracker/assets/139672976/8f8bef4e-6735-464f-a180-f2bc17633b1b)
-![Screenshot 2024-04-22 154204](https://github.com/DharshiBalasubramaniyam/Fullstack-Expense-Tracker/assets/139672976/994d23f0-e7c1-42a6-9571-44fd4353396e)
-![Screenshot 2024-04-22 154244](https://github.com/DharshiBalasubramaniyam/Fullstack-Expense-Tracker/assets/139672976/7e43cb13-6187-4af0-8900-66afef908f66)
-![Screenshot 2024-04-22 154301](https://github.com/DharshiBalasubramaniyam/Fullstack-Expense-Tracker/assets/139672976/1b308447-f5ef-4f26-826b-0e9f42e5914f)
+---
+
+## 🚀 Features
+
+- 🔐 JWT Authentication & Authorization
+- 👤 User Registration with Email Verification
+- 🔑 Secure Login System
+- 🔄 Password Reset Flow
+- 📧 Email Verification Codes
+- 💸 Expense CRUD APIs (Create, Read, Update, Delete)
+- 🧾 User-linked Expenses
+- 🛡️ Spring Security Configuration
+- 🗄️ MySQL Database Integration
+- 📦 Clean layered architecture (Controller → Service → Repository)
+- ⚡ RESTful API design
+- 🌐 React frontend (in progress)
+
+---
+
+## 🧱 Tech Stack
+
+**Backend**
+- Java 17
+- Spring Boot 3
+- Spring Security
+- JWT (jjwt)
+- Spring Data JPA
+- Hibernate
+- MySQL
+- Maven
+
+**Frontend**
+- React + Vite
+- Axios
+- Modern JavaScript
+
+---
+
+## 📂 Project Structure
+
+backend/
+controllers/
+services/
+repository/
+models/
+security/
+jwt/
+frontend/
+react app
+
+---
+
+## 🔐 Authentication Flow
+
+1. User Signup
+2. Email verification code generated
+3. User verifies account
+4. User logs in
+5. JWT token issued
+6. Token required for protected APIs
+
+---
+
+## 📌 Main API Endpoints
+
+### Auth
+POST /mywallet/auth/signup
+GET /mywallet/auth/signup/verify
+POST /mywallet/auth/signin
+
+
+### Expenses
 
 
 
-Admin's stuff
-
-![Screenshot 2024-04-18 092245](https://github.com/DharshiBalasubramaniyam/Fullstack-Expense-Tracker/assets/139672976/06454812-f542-4404-b9bf-e7d9b96b043d)
-![Screenshot 2024-04-18 092306](https://github.com/DharshiBalasubramaniyam/Fullstack-Expense-Tracker/assets/139672976/a024fadc-5f6a-4e3f-96f6-f38dd1f6b477)
-![Screenshot 2024-04-18 092325](https://github.com/DharshiBalasubramaniyam/Fullstack-Expense-Tracker/assets/139672976/5e93095e-f4be-4245-b3a4-8653cd9fea27)
-![Screenshot 2024-04-18 092342](https://github.com/DharshiBalasubramaniyam/Fullstack-Expense-Tracker/assets/139672976/5d40498e-ec3b-4559-ba15-efdf9c248d22)
-![Screenshot 2024-04-18 092805](https://github.com/DharshiBalasubramaniyam/Fullstack-Expense-Tracker/assets/139672976/aa94d2da-0080-421b-a191-d2ff9fb4472f)
-![Screenshot 2024-04-18 092822](https://github.com/DharshiBalasubramaniyam/Fullstack-Expense-Tracker/assets/139672976/6cb49c2c-8317-4cec-ad16-b9496d97b16f)
+GET /mywallet/expenses
+POST /mywallet/expenses
+PUT /mywallet/expenses/{id}
+DELETE /mywallet/expenses/{id}
 
 
+All expense APIs require:
+
+
+
+Authorization: Bearer <JWT_TOKEN>
+
+
+---
+
+## ⚙️ Setup Instructions
+
+### 1️⃣ Clone
+
+
+
+git clone https://github.com/VETHAPRIYA/Vetha-s-FinGuard-Personal-Finance-Intelligence-Platform.git
+
+
+### 2️⃣ Configure Database
+
+Edit:
+
+
+
+backend/src/main/resources/application.properties
+
+
+Set your MySQL credentials.
+
+---
+
+### 3️⃣ Run Backend
+
+Using IntelliJ:
+
+
+
+Run → ExpenseTrackerApplication
+
+
+Backend runs at:
+
+
+
+http://localhost:8080
+
+
+---
+
+## 🧪 Testing APIs
+
+Use:
+
+- IntelliJ HTTP client
+- Postman
+- Thunder Client (VS Code)
+
+---
+
+## 📈 Resume Value
+
+This project demonstrates:
+
+- Secure backend design
+- JWT security
+- Email verification workflows
+- REST API development
+- Database modeling
+- Full-stack integration
+- Real-world finance use case
+
+---
+
+## 🛠️ Future Enhancements
+
+- React dashboard UI
+- Charts & analytics
+- Budget tracking
+- AI expense categorization
+- PDF report export
+- Cloud deployment
+
+---
+
+## 👩‍💻 Author
+
+**Vethapriya**  
+FinGuard — Personal Finance Intelligence Platform
 
