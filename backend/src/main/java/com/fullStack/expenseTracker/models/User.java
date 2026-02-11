@@ -1,17 +1,14 @@
 package com.fullStack.expenseTracker.models;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
+import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
+import jakarta.persistence.*;
+import jakarta.validation.constraints.*;
+import lombok.*;
+
 import java.util.Date;
 import java.util.HashSet;
 import java.util.Set;
-
-import jakarta.persistence.*;
-import jakarta.validation.constraints.Email;
-import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.Size;
-import lombok.AllArgsConstructor;
-import lombok.Builder;
-import lombok.Data;
-import lombok.NoArgsConstructor;
 
 @Data
 @AllArgsConstructor
@@ -23,46 +20,38 @@ import lombok.NoArgsConstructor;
                 @UniqueConstraint(columnNames = "email")
         })
 @Builder
+@JsonIgnoreProperties({"hibernateLazyInitializer","handler"})
 public class User {
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
     @NotBlank
-    @Size(min=3, max = 20)
+    @Size(min=3, max=20)
     private String username;
 
     @NotBlank
     @Email
     private String email;
 
-    @NotBlank
+    @JsonIgnore
     private String password;
 
-    @Size(max = 64)
+    @JsonIgnore
     private String verificationCode;
 
+    @JsonIgnore
     private Date verificationCodeExpiryTime;
 
     private boolean enabled;
-
     private String profileImgUrl;
 
     @ManyToMany(fetch = FetchType.LAZY)
-    @JoinTable(  name = "user_roles",
-            joinColumns = @JoinColumn(name = "user_id"),
-            inverseJoinColumns = @JoinColumn(name = "role_id"))
+    @JsonIgnore
+    @JoinTable(
+            name="user_roles",
+            joinColumns=@JoinColumn(name="user_id"),
+            inverseJoinColumns=@JoinColumn(name="role_id"))
     private Set<Role> roles = new HashSet<>();
-
-
-    public User(String username, String email, String password, String verificationCode, Date verificationCodeExpiryTime, boolean enabled, Set<Role> roles) {
-        this.username = username;
-        this.email = email;
-        this.password = password;
-        this.verificationCode = verificationCode;
-        this.verificationCodeExpiryTime = verificationCodeExpiryTime;
-        this.enabled = enabled;
-        this.roles = roles;
-    }
-
 }

@@ -1,0 +1,24 @@
+POST http://localhost:8080/mywallet/auth/signin
+Content-Type: application/json
+
+{
+  "email": "vethapriya8@gmail.com",
+  "password": "password123456"
+}
+
+###
+GET http://localhost:8080/mywallet/expenses
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ2ZXRoYXByaXlhOEBnbWFpbC5jb20iLCJpYXQiOjE3NzA3OTYyODUsImV4cCI6MTc3MDg4MjY4NX0.b0bsN2xCkqZMkt1d5RF-L0O7fFn4uGLOVTrBZ6B8r0A
+
+###
+POST http://localhost:8080/mywallet/expenses
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ2ZXRoYXByaXlhOEBnbWFpbC5jb20iLCJpYXQiOjE3NzA3OTYyODUsImV4cCI6MTc3MDg4MjY4NX0.b0bsN2xCkqZMkt1d5RF-L0O7fFn4uGLOVTrBZ6B8r0A
+
+{
+  "title": "Lunch",
+  "amount": 150,
+  "category": "Food",
+  "date": "2026-02-11",
+  "note": "Office lunch"
+}
