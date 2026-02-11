@@ -1,0 +1,221 @@
+POST http://localhost:8080/mywallet/auth/signup
+Content-Type: application/json
+
+{
+  "userName": "vetha11",
+  "email": "vethapriya11@gmail.com",
+  "password": "password123456"
+}
+
+###
+
+GET http://localhost:8080/mywallet/auth/signup/verify?code=514915
+
+###
+PUT http://localhost:8080/mywallet/expenses/1
+Content-Type: application/json
+
+{
+  "title": "Dinner Updated",
+  "amount": 300,
+  "category": "Food",
+  "date": "2026-02-11",
+  "note": "Updated"
+}
+
+
+###
+GET http://localhost:8080/mywallet/expenses
+
+###
+GET http://localhost:8080/mywallet/expenses/2
+
+
+###
+DELETE http://localhost:8080/mywallet/expenses/1
+
+
+###
+GET http://localhost:8080/mywallet/expenses
+
+
+###
+GET http://localhost:8080/mywallet/expenses/1
+
+###
+POST http://localhost:8080/mywallet/expenses
+Content-Type: application/json
+
+{
+  "title": "Dinner",
+  "amount": 250,
+  "category": "Food",
+  "date": "2026-02-11",
+  "note": "Team dinner"
+}
+
+###
+PUT http://localhost:8080/mywallet/expenses/2
+Content-Type: application/json
+
+{
+  "title": "Updated Lunch",
+  "amount": 150,
+  "category": "Food",
+  "date": "2026-02-11",
+  "note": "Updated note"
+}
+
+###
+DELETE http://localhost:8080/mywallet/expenses/4
+
+###
+GET http://localhost:8080/mywallet/expenses/2
+
+###
+POST http://localhost:8080/mywallet/auth/signin
+Content-Type: application/json
+
+{
+  "email": "vethapriya8@gmail.com",
+  "password": "password123456"
+}
+###
+POST http://localhost:8080/mywallet/expenses
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ2ZXRoYXByaXlhOEBnbWFpbC5jb20iLCJpYXQiOjE3NzA3Nzc2MjMsImV4cCI6MTc3MDg2NDAyM30.kOmpyUCRwPHvrOQFBI4XdPuZpRqqzSb4MhH-UpG5Dck
+Content-Type: application/json
+
+{
+  "title": "Coffee",
+  "amount": 90,
+  "category": "Food",
+  "date": "2026-02-11",
+  "note": "Morning coffee"
+}
+
+###
+POST http://localhost:8080/mywallet/auth/signup
+Content-Type: application/json
+
+{
+  "userName": "vetha03",
+  "email": "vethapriya8@gmail.com",
+  "password": "password123456"
+}
+
+###
+POST http://localhost:8080/mywallet/auth/signin
+Content-Type: application/json
+
+{
+  "email": "vethapriya8@gmail.com",
+  "password": "password123456"
+}
+
+###
+GET http://localhost:8080/mywallet/expenses
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ2ZXRoYXByaXlhOEBnbWFpbC5jb20iLCJpYXQiOjE3NzA3OTI4NjIsImV4cCI6MTc3MDg3OTI2Mn0.mQIuJs141oV5Mht-a1t8WbZOJw45cwrJhZM2UsCh-1g
+
+###
+PUT http://localhost:8080/mywallet/expenses/ID
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ2ZXRoYXByaXlhOEBnbWFpbC5jb20iLCJpYXQiOjE3NzA3ODcyODEsImV4cCI6MTc3MDg3MzY4MX0.i3WD0XFmyJmUpfigGFBPwONJ5ajHo5wGrQUWY13QLc8
+Content-Type: application/json
+
+{
+  "title": "Room rent",
+  "amount": 12000,
+  "category": "Home",
+  "date": "2026-02-01",
+  "note": "Updated"
+}
+
+###
+GET http://localhost:8080/mywallet/expenses/2
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ2ZXRoYXByaXlhOEBnbWFpbC5jb20iLCJpYXQiOjE3NzA3ODY1MDUsImV4cCI6MTc3MDg3MjkwNX0.TospnSbreTrX1lOMMawSCm6hjUt9RKd35sbI1Rpl6Qc
+
+
+###
+PUT http://localhost:8080/mywallet/expenses/2
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ2ZXRoYXByaXlhOEBnbWFpbC5jb20iLCJpYXQiOjE3NzA3ODY1MDUsImV4cCI6MTc3MDg3MjkwNX0.TospnSbreTrX1lOMMawSCm6hjUt9RKd35sbI1Rpl6Qc
+Content-Type: application/json
+
+{
+  "title": "Taxi Updated",
+  "amount": 120,
+  "category": "Travel",
+  "date": "2026-02-11",
+  "note": "Updated"
+}
+
+###
+GET http://localhost:8080/mywallet/expenses
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ2ZXRoYXByaXlhOEBnbWFpbC5jb20iLCJpYXQiOjE3NzA3ODY1MDUsImV4cCI6MTc3MDg3MjkwNX0.TospnSbreTrX1lOMMawSCm6hjUt9RKd35sbI1Rpl6Qc
+
+###
+POST http://localhost:8080/mywallet/expenses
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ2ZXRoYXByaXlhOEBnbWFpbC5jb20iLCJpYXQiOjE3NzA3OTI4NjIsImV4cCI6MTc3MDg3OTI2Mn0.mQIuJs141oV5Mht-a1t8WbZOJw45cwrJhZM2UsCh-1g
+
+{
+  "title": "Taxi",
+  "amount": 1200,
+  "category": "Travel",
+  "date": "2026-02-11",
+  "note": "Office ride"
+}
+
+###
+GET http://localhost:8080/mywallet/expenses
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ2ZXRoYXByaXlhOEBnbWFpbC5jb20iLCJpYXQiOjE3NzA3ODc5MzMsImV4cCI6MTc3MDg3NDMzM30.y3QxPIdkQOWUqelcMi0uJI87wK1gEPSgNsCro2aK6pk
+
+###
+POST http://localhost:8080/mywallet/expenses
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ2ZXRoYXByaXlhOEBnbWFpbC5jb20iLCJpYXQiOjE3NzA3OTIzOTYsImV4cCI6MTc3MDg3ODc5Nn0.IEoVpAbrUzhajlHDXAPyycbiUL2YE-nL8683QvQlMw4
+Content-Type: application/json
+
+{
+  "title": "Coffee",
+  "amount": 80,
+  "category": "Food",
+  "date": "2026-02-11",
+  "note": "Morning coffee"
+}
+
+###
+PUT http://localhost:8080/mywallet/expenses/7
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ2ZXRoYXByaXlhOEBnbWFpbC5jb20iLCJpYXQiOjE3NzA3OTIzOTYsImV4cCI6MTc3MDg3ODc5Nn0.IEoVpAbrUzhajlHDXAPyycbiUL2YE-nL8683QvQlMw4
+Content-Type: application/json
+
+{
+  "title": "Coffee Updated",
+  "amount": 100,
+  "category": "Food",
+  "date": "2026-02-11",
+  "note": "Updated"
+}
+
+###
+PUT http://localhost:8080/mywallet/expenses/5
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ2ZXRoYXByaXlhOEBnbWFpbC5jb20iLCJpYXQiOjE3NzA3OTI4NjIsImV4cCI6MTc3MDg3OTI2Mn0.mQIuJs141oV5Mht-a1t8WbZOJw45cwrJhZM2UsCh-1g
+Content-Type: application/json
+
+{
+  "title": "Taxi Updated Final",
+  "amount": 180,
+  "category": "Travel",
+  "date": "2026-02-11",
+  "note": "Updated after fix"
+}
+
+###
+PUT http://localhost:8080/mywallet/expenses/5
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ2ZXRoYXByaXlhOEBnbWFpbC5jb20iLCJpYXQiOjE3NzA3OTM3MDAsImV4cCI6MTc3MDg4MDEwMH0.sW9iQMkN6bFZ8EGRpoHg-fsH5I7N33FGi8-v_bzIXrk
+Content-Type: application/json
+
+{
+  "title": "Taxi Fixed",
+  "amount": 200,
+  "category": "Travel",
+  "date": "2026-02-11",
+  "note": "Fixed update"
+}
